@@ -2,7 +2,7 @@
 
 * 환경 & 토큰 설정
 
-* 데이터 수집 (토큰 있으면 GitHub API, 없으면 예시 데이터)
+* 데이터 수집 (토큰 있으면 GitHub API)
 
 * Feature Engineering
 
